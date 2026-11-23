@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My First Website - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and navigation: identical on every page -->
+  <header class="site-header">
+    <p class="site-title">My First Mutipaged-website</p>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="games.html" aria-current="page">Games</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+<!-- main starts here -->
+  <main>
+    <h1>My favorite games</h1>
+
+    <section>
+      <h2>Check these games</h2>
+      <p class="big"><strong>Discover my niche games.</strong> They aren't mainstream, but you'll find them if you look hard enough!</p>
+    </section>
+
+    <section>
+      <h2>Games I Play</h2>
+      <!-- games i find enjoyable this is for the sake of the project -->
+      <div class="table-wrap">
+        <table>
+<!-- Making the table and splitiing the Table headers and the table rows -->
+
+          <caption>A few games worth trying</caption>
+<!-- caption is to write a comment on top of the table -->
+
+          <thead>
+            <tr>
+              <th scope="col">Game</th>
+              <th scope="col">Genre</th>
+              <th scope="col">Developer</th>
+            </tr>
+          </thead>
+
+<!-- The Table body insert for rows and names -->
+          <tbody>
+            <tr> <td>2XKO</td><td>Tag-team fighting</td><td>Riot Games</td></tr>
+            <tr><td>Deadlock</td><td>3D MOBA</td><td>Valve Corp</td></tr>
+            <tr><td>Hollow Knight</td><td>Metroidvania</td><td>Team Cherry</td></tr>
+            <tr><td>SpeedRunners</td><td>Racing Platformer</td><td>Double Dutch Games</td></tr>
+            <tr><td>Hades</td><td>Action Roguelike</td><td>Supergiant Games</td></tr>
+	    <tr><td>Amnesia:Rebirth</td><td>Horror First-Person</td><td>Frictional games</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+<!-- adding a video and sound segment -->
+    <section>
+      <h2>Watch</h2>
+	<h3>This video is funny</h3>
+	<video controls width="600">
+		<source src="media/Aim_Bad.mp4" type="video/mp4">
+		your browser does not support the video element
+	</video>
+<!-- upove this comment is this video source section -->
+<!-- below this comment is the audio source segment -->
+
+      <h2>Listen</h2>
+      <h3>A short game-style tune</h3>
+      <audio controls>
+        <source src="media/hidden_king.wav" type="audio/wav">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Delusional123 - 2026</p>
+    <p><em>Thanks for checking out my website</em></p>
+  </footer>
+
+</body>
+</html>

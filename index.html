@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My First Website - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and navigation: identical on every page -->
+  <header class="site-header">
+    <p class="site-title">My First Mutipaged-website</p>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="games.html">Games</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Welcome to my website!</h1>
+
+    <section>
+      <h2>The Big Hook</h2>
+
+      <p class="big">I'm learning <strong>HTML</strong>, <em>CSS</em> and <u>JavaScript</u>, and I'm using this site to share <span class="accent">niche games</span> that aren't mainstream.</p>
+      <p>Click the button to see something cool:</p>
+      <!-- The only JavaScript on the site: a simple alert box -->
+      <button type="button" onclick="alert('Hello, is this thing on?')">I'M RIGHT HERE!</button>
+    </section>
+
+    <section>
+      <h2>About this site</h2>
+      <h3>My favorite activities</h3>
+      <ul>
+        <li>Gaming</li>
+        <li>Learning HTML</li>
+        <li>Watching my friends play on Discord</li>
+      </ul>
+      <h3>My goals</h3>
+      <ol>
+        <li>Learn HTML</li>
+        <li>Learn CSS</li>
+        <li>Build a website</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Something fun</h2>
+      <p>Click the kitten to find a fun, non-toxic game (opens in a new tab). Or visit my <a href="games.html">games page</a>.</p>
+      <a class="image-link" href="https://2xko.riotgames.com/en-us/" target="_blank" rel="noopener noreferrer">
+        <img src="images/cute_car.jpg" alt="A fluffy orange kitten with blue eyes" width="400">
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Delusional123 - 2026</p>
+    <p><em>Thanks for checking out my website</em></p>
+  </footer>
+
+</body>
+</html>
