@@ -82,7 +82,7 @@ img { max-width: 100%; height: auto; border-radius: var(--radius); }
 .lead { font-size: 1.5rem; font-weight: 600; }
 
 .site-footer { margin-top: 4rem; padding-bottom: 2rem; border-top: 3px solid var(--ink); font-size: 0.95rem; }
-
+/* for the videos and links to make it transparent and no animation*/
 @media (prefers-reduced-motion: no-preference) {
   button, .site-nav a { transition: background 0.15s, color 0.15s; }
 }
